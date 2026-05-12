@@ -1,12 +1,15 @@
 import 'package:flutter/material.dart';
 
+import 'committees/committee_data.dart';
+import 'committees/committee_detail_page.dart';
+
 class ParalympicCommitteePage extends StatelessWidget {
   const ParalympicCommitteePage({super.key});
+
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(title: const Text('اللجنة البارالمبية')),
-      body: const Center(child: Text('صفحة اللجنة البارالمبية')),
+    return CommitteeDetailPage(
+      committee: committeeById('paralympic_committee'),
     );
   }
 }

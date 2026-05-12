@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "supabase": "^2.98.2"
+  },
+  "_npx": {
+    "packages": [
+      "supabase@latest"
+    ]
+  }
+}
